@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://et6666660-eng.github.io/tenon-w35-s2-tp046-sliding-glass-keyless/sitemap.xml
